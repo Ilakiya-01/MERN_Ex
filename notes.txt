@@ -1,0 +1,15 @@
+npm create vite@latest portfolio
+select react framework
+select javascript variant
+cd portfolio
+npm install
+then go to the official tail wind website 
+go to docs ..
+this will be the command there to 
+npm install tailwindcss @tailwindcss/vite
+run this in terminal 
+vite.congif.js modify as mentioned in official web 
+modify the css in index.css 
+remove the app.css and app.jsx in app.jxs only you will code the main thing 
+must include the tailwind css others normal css wont work 
+npm run dev final command 
